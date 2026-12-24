@@ -139,12 +139,11 @@
 
 ## Education & Training
 
-- **KT Cloud TechUp 5기** · 클라우드 인프라 과정 (진행 중)
-- **한국공학대학교** · IT경영학
+- **KT Cloud TechUp 5기** · 클라우드 인프라 과정
 
 ## Current Focus
 
-Hybrid Cloud Architecture · Cloud Networking · Virtualization · Kubernetes
+Hybrid Cloud · Private Cloud · Cloud Architecture · Cloud Networking · Virtualization · Kubernetes
 
 ---
 
