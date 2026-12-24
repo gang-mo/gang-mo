@@ -1,13 +1,13 @@
 <div align="center">
 
-# YUNMO KANG
+<a href="https://github.com/gang-mo">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=25&pause=1000&color=2C9FDB&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+gang-mo;Cloud+Infrastructure+%26+Hybrid+Cloud;Cloud+%C2%B7+Kubernetes+%C2%B7+Networking" alt="Typing SVG"/>
+</a>
 
 ### Cloud Infrastructure · Hybrid Cloud
 
 백엔드 개발 경험을 바탕으로 클라우드 인프라를 설계하고 구축합니다.  
 퍼블릭 클라우드와 프라이빗 클라우드를 연결하는 아키텍처에 관심을 두고 있습니다.
-
-[![Tech Blog](https://img.shields.io/badge/Tech_Blog-EB531F?style=flat-square&logo=tistory&logoColor=white)](https://kym12.tistory.com)
 
 </div>
 
@@ -51,11 +51,6 @@
 
 `AWS` `ECR` `GitHub Actions` `Argo CD`
 
-### Backend Projects
-
-- **[nextDoor](https://github.com/yangjoonhyung/nextDoor)** — Spring Boot, JPA, MySQL 백엔드 개발 및 AWS EC2 배포
-- **[yaeottae](https://github.com/yangjoonhyung/yaeottae)** — 회원 인증, 음식점·리뷰 기능, 외부 API 연동
-
 ---
 
 ## Cloud & Infrastructure
@@ -98,12 +93,15 @@
 ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
 ![Kiali](https://img.shields.io/badge/Kiali-2A3FC7?style=flat-square&logo=kiali&logoColor=white)
 
-### Linux & Networking
+### Linux
 
 ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white)
 ![Rocky Linux](https://img.shields.io/badge/Rocky_Linux-10B981?style=flat-square&logo=rockylinux&logoColor=white)
 ![Red Hat](https://img.shields.io/badge/Red_Hat-EE0000?style=flat-square&logo=redhat&logoColor=white)
 ![CentOS](https://img.shields.io/badge/CentOS-262577?style=flat-square&logo=centos&logoColor=white)
+
+### Networking
+
 ![Tailscale](https://img.shields.io/badge/Tailscale-242424?style=flat-square&logo=tailscale&logoColor=white)
 ![Headscale](https://img.shields.io/badge/Headscale-445561?style=flat-square)
 ![TCP/IP](https://img.shields.io/badge/TCP%2FIP-475569?style=flat-square)
@@ -147,8 +145,6 @@
 ## Current Focus
 
 Hybrid Cloud Architecture · Cloud Networking · Virtualization · Kubernetes
-
-AWS Certified Solutions Architect – Associate 학습 중
 
 ---
 
