@@ -15,7 +15,7 @@
 
 ## Projects
 
-### [CoconutCloud](https://github.com/KT-Coconut-Cloud) · In Progress
+### [CoconutCloud](https://github.com/KT-Coconut-Cloud)
 
 **Hybrid Cloud · Data Security**
 
