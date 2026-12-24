@@ -103,7 +103,7 @@
 ### Networking
 
 ![Tailscale](https://img.shields.io/badge/Tailscale-242424?style=flat-square&logo=tailscale&logoColor=white)
-![Headscale](https://img.shields.io/badge/Headscale-445561?style=flat-square)
+![WireGuard](https://img.shields.io/badge/WireGuard-88171A?style=flat-square&logo=wireguard&logoColor=white)
 ![TCP/IP](https://img.shields.io/badge/TCP%2FIP-475569?style=flat-square)
 
 ---
