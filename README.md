@@ -20,7 +20,7 @@
 **Hybrid Cloud · Data Security**
 
 - 온프레미스 데이터의 가명처리 및 AWS 반출·검사·분석을 위한 하이브리드 플랫폼
-- AWS 데이터 반출 경로, 업로드 권한 및 비용 검토 담당
+- AWS 인프라 아키텍처 설계·구축 및 운영 전반, FinOps 담당
 
 `AWS` `Kubernetes` `Argo CD` `Vault`
 
